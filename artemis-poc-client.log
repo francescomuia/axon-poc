@@ -1,0 +1,20 @@
+curl -i -X POST http://localhost:8080/poc/events/rmq-001
+HTTP/1.1 202 Accepted
+Content-Type: text/plain;charset=UTF-8
+content-length: 15
+
+queued: rmq-001
+
+curl -i -X POST http://localhost:8080/poc/events/rmq-001
+HTTP/1.1 202 Accepted
+Content-Type: text/plain;charset=UTF-8
+content-length: 15
+
+queued: rmq-001
+
+curl -i -X POST http://localhost:8080/poc/events/nack-rmq-001
+HTTP/1.1 202 Accepted
+Content-Type: text/plain;charset=UTF-8
+content-length: 20
+
+queued: nack-rmq-001

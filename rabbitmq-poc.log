@@ -1,0 +1,153 @@
+/home/fmuia/.sdkman/candidates/java/21.0.4-tem/bin/java -Dmaven.multiModuleProjectDirectory=/home/fmuia/work/projects/axon-platform/axon/axon-poc -Djansi.passthrough=true -Dmaven.home=/home/fmuia/Programmi/idea-IU-262.11879.100/plugins/maven-plugin/lib/maven3 -Dclassworlds.conf=/home/fmuia/Programmi/idea-IU-262.11879.100/plugins/maven-plugin/lib/maven3/bin/m2.conf -javaagent:/home/fmuia/Programmi/idea-IU-262.11879.100/lib/idea_rt.jar=35085 -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath /home/fmuia/Programmi/idea-IU-262.11879.100/plugins/maven-plugin/lib/maven3/boot/plexus-classworlds-2.11.0.jar:/home/fmuia/Programmi/idea-IU-262.11879.100/plugins/maven-plugin/lib/maven3/boot/plexus-classworlds.license org.codehaus.classworlds.Launcher -Didea.version=2026.2.4 quarkus:dev
+[INFO] Scanning for projects...
+[INFO]
+[INFO] -----------------------< it.axon.poc:broker-poc >-----------------------
+[INFO] Building broker-poc 1.0.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] ------------------------------[ quarkus ]-------------------------------
+[INFO]
+[INFO] --- quarkus:4.0.1:dev (default-cli) @ broker-poc ---
+[INFO] Invoking resources:3.3.1:resources (default-resources) @ broker-poc
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Invoking quarkus:4.0.1:generate-code (default-generate-code) @ broker-poc
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/quarkus/quarkus-messaging-rabbitmq-dev/4.0.1/quarkus-messaging-rabbitmq-dev-4.0.1.jar
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/quarkus/quarkus-messaging-dev/4.0.1/quarkus-messaging-dev-4.0.1.jar
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/quarkus/quarkus-messaging-dev/4.0.1/quarkus-messaging-dev-4.0.1.jar
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/quarkus/quarkus-messaging-rabbitmq-dev/4.0.1/quarkus-messaging-rabbitmq-dev-4.0.1.jar
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/quarkus/quarkus-messaging-rabbitmq-dev/4.0.1/quarkus-messaging-rabbitmq-dev-4.0.1.jar
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/quarkus/quarkus-messaging-dev/4.0.1/quarkus-messaging-dev-4.0.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-dev/4.0.1/quarkus-messaging-dev-4.0.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-rabbitmq-dev/4.0.1/quarkus-messaging-rabbitmq-dev-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-dev/4.0.1/quarkus-messaging-dev-4.0.1.jar (20 kB at 164 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-rabbitmq-dev/4.0.1/quarkus-messaging-rabbitmq-dev-4.0.1.jar (11 kB at 75 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/quarkus/quarkus-messaging-dev/4.0.1/quarkus-messaging-dev-4.0.1.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/quarkus/quarkus-messaging-dev/4.0.1/quarkus-messaging-dev-4.0.1.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/quarkus/quarkus-messaging-dev/4.0.1/quarkus-messaging-dev-4.0.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-dev/4.0.1/quarkus-messaging-dev-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-dev/4.0.1/quarkus-messaging-dev-4.0.1.pom (879 B at 2.4 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/quarkus/quarkus-messaging-rabbitmq-dev/4.0.1/quarkus-messaging-rabbitmq-dev-4.0.1.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/quarkus/quarkus-messaging-rabbitmq-dev/4.0.1/quarkus-messaging-rabbitmq-dev-4.0.1.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/quarkus/quarkus-messaging-rabbitmq-dev/4.0.1/quarkus-messaging-rabbitmq-dev-4.0.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-rabbitmq-dev/4.0.1/quarkus-messaging-rabbitmq-dev-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-rabbitmq-dev/4.0.1/quarkus-messaging-rabbitmq-dev-4.0.1.pom (889 B at 787 B/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/quarkus/quarkus-messaging-rabbitmq-deployment/4.0.1/quarkus-messaging-rabbitmq-deployment-4.0.1.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/quarkus/quarkus-messaging-rabbitmq-deployment/4.0.1/quarkus-messaging-rabbitmq-deployment-4.0.1.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/quarkus/quarkus-messaging-rabbitmq-deployment/4.0.1/quarkus-messaging-rabbitmq-deployment-4.0.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-rabbitmq-deployment/4.0.1/quarkus-messaging-rabbitmq-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-rabbitmq-deployment/4.0.1/quarkus-messaging-rabbitmq-deployment-4.0.1.pom (3.7 kB at 8.1 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/quarkus/quarkus-messaging-deployment/4.0.1/quarkus-messaging-deployment-4.0.1.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/quarkus/quarkus-messaging-deployment/4.0.1/quarkus-messaging-deployment-4.0.1.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/quarkus/quarkus-messaging-deployment/4.0.1/quarkus-messaging-deployment-4.0.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-deployment/4.0.1/quarkus-messaging-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-deployment/4.0.1/quarkus-messaging-deployment-4.0.1.pom (5.5 kB at 119 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/quarkus/quarkus-mutiny-reactive-streams-operators-deployment/4.0.1/quarkus-mutiny-reactive-streams-operators-deployment-4.0.1.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/quarkus/quarkus-mutiny-reactive-streams-operators-deployment/4.0.1/quarkus-mutiny-reactive-streams-operators-deployment-4.0.1.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/quarkus/quarkus-mutiny-reactive-streams-operators-deployment/4.0.1/quarkus-mutiny-reactive-streams-operators-deployment-4.0.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-mutiny-reactive-streams-operators-deployment/4.0.1/quarkus-mutiny-reactive-streams-operators-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-mutiny-reactive-streams-operators-deployment/4.0.1/quarkus-mutiny-reactive-streams-operators-deployment-4.0.1.pom (2.5 kB at 6.9 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/org/commonmark/commonmark/0.32.0/commonmark-0.32.0.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/org/commonmark/commonmark/0.32.0/commonmark-0.32.0.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/org/commonmark/commonmark/0.32.0/commonmark-0.32.0.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/commonmark/commonmark/0.32.0/commonmark-0.32.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/commonmark/commonmark/0.32.0/commonmark-0.32.0.pom (2.4 kB at 5.5 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/org/commonmark/commonmark-parent/0.32.0/commonmark-parent-0.32.0.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/org/commonmark/commonmark-parent/0.32.0/commonmark-parent-0.32.0.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/org/commonmark/commonmark-parent/0.32.0/commonmark-parent-0.32.0.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/commonmark/commonmark-parent/0.32.0/commonmark-parent-0.32.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/commonmark/commonmark-parent/0.32.0/commonmark-parent-0.32.0.pom (14 kB at 29 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/org/testcontainers/testcontainers-rabbitmq/2.0.5/testcontainers-rabbitmq-2.0.5.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/org/testcontainers/testcontainers-rabbitmq/2.0.5/testcontainers-rabbitmq-2.0.5.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/org/testcontainers/testcontainers-rabbitmq/2.0.5/testcontainers-rabbitmq-2.0.5.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/testcontainers/testcontainers-rabbitmq/2.0.5/testcontainers-rabbitmq-2.0.5.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/testcontainers/testcontainers-rabbitmq/2.0.5/testcontainers-rabbitmq-2.0.5.pom (1.5 kB at 5.0 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/org/commonmark/commonmark/0.32.0/commonmark-0.32.0.jar
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/quarkus/quarkus-mutiny-reactive-streams-operators-deployment/4.0.1/quarkus-mutiny-reactive-streams-operators-deployment-4.0.1.jar
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/quarkus/quarkus-messaging-deployment/4.0.1/quarkus-messaging-deployment-4.0.1.jar
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/org/testcontainers/testcontainers-rabbitmq/2.0.5/testcontainers-rabbitmq-2.0.5.jar
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/quarkus/quarkus-messaging-rabbitmq-deployment/4.0.1/quarkus-messaging-rabbitmq-deployment-4.0.1.jar
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/quarkus/quarkus-messaging-deployment/4.0.1/quarkus-messaging-deployment-4.0.1.jar
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/quarkus/quarkus-messaging-deployment/4.0.1/quarkus-messaging-deployment-4.0.1.jar
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/org/testcontainers/testcontainers-rabbitmq/2.0.5/testcontainers-rabbitmq-2.0.5.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-deployment/4.0.1/quarkus-messaging-deployment-4.0.1.jar
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/quarkus/quarkus-mutiny-reactive-streams-operators-deployment/4.0.1/quarkus-mutiny-reactive-streams-operators-deployment-4.0.1.jar
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/org/commonmark/commonmark/0.32.0/commonmark-0.32.0.jar
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/quarkus/quarkus-messaging-rabbitmq-deployment/4.0.1/quarkus-messaging-rabbitmq-deployment-4.0.1.jar
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/org/commonmark/commonmark/0.32.0/commonmark-0.32.0.jar
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/quarkus/quarkus-mutiny-reactive-streams-operators-deployment/4.0.1/quarkus-mutiny-reactive-streams-operators-deployment-4.0.1.jar
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/org/testcontainers/testcontainers-rabbitmq/2.0.5/testcontainers-rabbitmq-2.0.5.jar
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/quarkus/quarkus-messaging-rabbitmq-deployment/4.0.1/quarkus-messaging-rabbitmq-deployment-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-deployment/4.0.1/quarkus-messaging-deployment-4.0.1.jar (95 kB at 326 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-rabbitmq-deployment/4.0.1/quarkus-messaging-rabbitmq-deployment-4.0.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/commonmark/commonmark/0.32.0/commonmark-0.32.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/testcontainers/testcontainers-rabbitmq/2.0.5/testcontainers-rabbitmq-2.0.5.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-mutiny-reactive-streams-operators-deployment/4.0.1/quarkus-mutiny-reactive-streams-operators-deployment-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-rabbitmq-deployment/4.0.1/quarkus-messaging-rabbitmq-deployment-4.0.1.jar (36 kB at 632 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/commonmark/commonmark/0.32.0/commonmark-0.32.0.jar (222 kB at 3.6 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/testcontainers/testcontainers-rabbitmq/2.0.5/testcontainers-rabbitmq-2.0.5.jar (11 kB at 162 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-mutiny-reactive-streams-operators-deployment/4.0.1/quarkus-mutiny-reactive-streams-operators-deployment-4.0.1.jar (8.2 kB at 110 kB/s)
+[INFO] Invoking compiler:3.16.0:compile (default-compile) @ broker-poc
+[INFO] Recompiling the module because of added or removed source files.
+[INFO] Compiling 2 source files with javac [debug parameters release 21] to target/classes
+[INFO] Invoking resources:3.3.1:testResources (default-testResources) @ broker-poc
+[INFO] skip non existing resourceDirectory /home/fmuia/work/projects/axon-platform/axon/axon-poc/src/test/resources
+[INFO] Invoking quarkus:4.0.1:generate-code-tests (default-generate-code-tests) @ broker-poc
+[INFO] Invoking compiler:3.16.0:testCompile (default-testCompile) @ broker-poc
+[INFO] Recompiling the module because of changed dependency.
+Listening for transport dt_socket at address: 5005
+2026-12-03 08:10:07,658 WARN  [io.quarkus.maven.dependency] (build-18) Artifact it.axon.poc:broker-poc does not have a defined module name; using computed name it.axon.poc.broker.poc
+2026-12-03 08:10:07,660 WARN  [io.quarkus.maven.dependency] (build-17) Artifact it.axon.poc:broker-poc does not have a defined module name; using computed name it.axon.poc.broker.poc
+2026-12-03 08:10:08,278 INFO  [org.testcontainers.DockerClientFactory] (build-19) Docker host IP address is localhost
+2026-12-03 08:10:08,290 INFO  [org.testcontainers.DockerClientFactory] (build-19) Connected to docker:
+  Server Version: 29.1.3
+  API Version: 1.52
+  Operating System: Ubuntu 26.04.1 LTS
+  Total Memory: 39831 MB
+2026-12-03 08:10:08,300 INFO  [org.testcontainers.images.PullPolicy] (build-19) Image pull policy will be performed by: DefaultPullPolicy()
+2026-12-03 08:10:08,301 INFO  [org.testcontainers.utility.ImageNameSubstitutor] (build-19) Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+2026-12-03 08:10:08,305 INFO  [org.testcontainers.DockerClientFactory] (build-19) Checking the system...
+2026-12-03 08:10:08,306 INFO  [org.testcontainers.DockerClientFactory] (build-19) ✔︎ Docker server version should be at least 1.6.0
+2026-12-03 08:10:12,600 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Starting to pull image
+2026-12-03 08:10:12,612 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  0 pending,  0 downloaded,  0 extracted, (0 bytes/0 bytes)
+2026-12-03 08:10:15,800 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers: 10 pending,  1 downloaded,  0 extracted, (0 bytes/? MB)
+2026-12-03 08:10:16,001 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  9 pending,  2 downloaded,  0 extracted, (0 bytes/? MB)
+2026-12-03 08:10:16,900 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  9 pending,  3 downloaded,  0 extracted, (3 MB/? MB)
+2026-12-03 08:10:18,800 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  8 pending,  4 downloaded,  0 extracted, (25 MB/? MB)
+2026-12-03 08:10:18,900 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  7 pending,  5 downloaded,  0 extracted, (25 MB/? MB)
+2026-12-03 08:10:19,300 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  6 pending,  6 downloaded,  0 extracted, (29 MB/? MB)
+2026-12-03 08:10:19,301 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  5 pending,  7 downloaded,  0 extracted, (29 MB/? MB)
+2026-12-03 08:10:21,500 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  4 pending,  8 downloaded,  0 extracted, (52 MB/? MB)
+2026-12-03 08:10:21,800 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  3 pending,  9 downloaded,  0 extracted, (54 MB/? MB)
+2026-12-03 08:10:22,328 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  3 pending,  9 downloaded,  1 extracted, (60 MB/? MB)
+2026-12-03 08:10:23,100 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  2 pending, 10 downloaded,  1 extracted, (69 MB/? MB)
+2026-12-03 08:10:23,100 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  1 pending, 11 downloaded,  1 extracted, (69 MB/? MB)
+2026-12-03 08:10:27,099 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  0 pending, 12 downloaded,  1 extracted, (109 MB/110 MB)
+2026-12-03 08:10:27,435 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  0 pending, 12 downloaded,  2 extracted, (109 MB/110 MB)
+2026-12-03 08:10:27,531 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  0 pending, 12 downloaded,  3 extracted, (109 MB/110 MB)
+2026-12-03 08:10:27,617 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  0 pending, 12 downloaded,  4 extracted, (109 MB/110 MB)
+2026-12-03 08:10:27,923 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  0 pending, 12 downloaded,  5 extracted, (109 MB/110 MB)
+2026-12-03 08:10:28,005 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  0 pending, 12 downloaded,  6 extracted, (109 MB/110 MB)
+2026-12-03 08:10:28,009 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  0 pending, 12 downloaded,  7 extracted, (109 MB/110 MB)
+2026-12-03 08:10:28,015 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  0 pending, 12 downloaded,  8 extracted, (109 MB/110 MB)
+2026-12-03 08:10:28,020 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  0 pending, 12 downloaded,  9 extracted, (109 MB/110 MB)
+2026-12-03 08:10:28,182 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pulling image layers:  0 pending, 12 downloaded, 10 extracted, (109 MB/110 MB)
+2026-12-03 08:10:28,185 INFO  [tc.docker.io/library/rabbitmq:3.12-management] (docker-java-stream--1440027566) Pull complete. 12 layers, pulled in 15s (downloaded 109 MB at 7 MB/s)
+2026-12-03 08:10:32,128 INFO  [io.quarkus.smallrye.reactivemessaging.rabbitmq.deployment.RabbitMQDevServicesProcessor] (ForkJoinPool.commonPool-worker-3) Dev Services for RabbitMQ started. Other Quarkus applications in dev mode will find the broker automatically. For Quarkus applications in production mode, you can connect to this by starting your application with -Drabbitmq-host=localhost -Drabbitmq-port=32815 -Drabbitmq-username=guest -Drabbitmq-password=guest
+__  ____  __  _____   ___  __ ____  ______
+ --/ __ \/ / / / _ | / _ \/ //_/ / / / __/
+ -/ /_/ / /_/ / __ |/ , _/ ,< / /_/ /\ \
+--\___\_\____/_/ |_/_/|_/_/|_|\____/___/
+2026-12-03 08:10:32,459 INFO  [io.smallrye.reactive.messaging.rabbitmq] (Quarkus Main Thread) SRMSG18036: RabbitMQ broker configured to [localhost:32815] for channel poc-in
+
+2026-12-03 08:10:32,495 INFO  [io.smallrye.reactive.messaging.rabbitmq] (Quarkus Main Thread) SRMSG18036: RabbitMQ broker configured to [localhost:32815] for channel poc-out
+2026-12-03 08:10:32,519 INFO  [io.smallrye.reactive.messaging.rabbitmq] (executor-thread-1) SRMSG18006: Establishing connection with RabbitMQ broker for channel `poc-in`
+2026-12-03 08:10:32,552 INFO  [io.smallrye.reactive.messaging.rabbitmq] (executor-thread-1) SRMSG18007: Connection with RabbitMQ broker established for channel `poc-in`
+2026-12-03 08:10:32,563 INFO  [io.smallrye.reactive.messaging.rabbitmq] (vert.x-eventloop-thread-3) SRMSG18057: Publisher ready for channel `poc-out`
+2026-12-03 08:10:32,576 INFO  [io.smallrye.reactive.messaging.rabbitmq] (executor-thread-1) SRMSG18046: Consumer started for channel `poc-in`, queue `axon.poc.queue`, consumer tag `amq.ctag-Bidj5kqLBHQ0kbPpNgIADg`
+2026-12-03 08:10:32,623 INFO  [io.quarkus] (Quarkus Main Thread) broker-poc 1.0.0-SNAPSHOT on JVM (powered by Quarkus 4.0.1) started in 25.692s. Listening on: http://localhost:8080
+2026-12-03 08:10:32,623 INFO  [io.quarkus] (Quarkus Main Thread) Profile dev activated. Live Coding activated.
+2026-12-03 08:10:32,623 INFO  [io.quarkus] (Quarkus Main Thread) Installed features: [cdi, compose, messaging, messaging-rabbitmq, rest, smallrye-context-propagation, vertx]
+2026-12-03 08:10:50,038 INFO  [it.axon.poc.BrokerFlow] (vert.x-eventloop-thread-0) POC_APPLIED id=rmq-001
+2026-12-03 08:11:30,840 INFO  [it.axon.poc.BrokerFlow] (vert.x-eventloop-thread-0) POC_DUPLICATE_IGNORED id=rmq-001
+2026-12-03 08:11:54,204 WARN  [it.axon.poc.BrokerFlow] (vert.x-eventloop-thread-0) POC_NACK id=nack-rmq-001
+2026-12-03 08:11:54,205 WARN  [io.smallrye.reactive.messaging.rabbitmq] (vert.x-eventloop-thread-0) SRMSG18013: A message sent to channel `poc-in` has been nacked, ignoring the failure and marking the RabbitMQ message as rejected
+

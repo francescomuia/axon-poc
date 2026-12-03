@@ -1,0 +1,344 @@
+/home/fmuia/.sdkman/candidates/java/21.0.4-tem/bin/java -Dmaven.multiModuleProjectDirectory=/home/fmuia/work/projects/axon-platform/axon/axon-poc -Djansi.passthrough=true -Dmaven.home=/home/fmuia/Programmi/idea-IU-262.11879.100/plugins/maven-plugin/lib/maven3 -Dclassworlds.conf=/home/fmuia/Programmi/idea-IU-262.11879.100/plugins/maven-plugin/lib/maven3/bin/m2.conf -javaagent:/home/fmuia/Programmi/idea-IU-262.11879.100/lib/idea_rt.jar=33469 -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath /home/fmuia/Programmi/idea-IU-262.11879.100/plugins/maven-plugin/lib/maven3/boot/plexus-classworlds-2.11.0.jar:/home/fmuia/Programmi/idea-IU-262.11879.100/plugins/maven-plugin/lib/maven3/boot/plexus-classworlds.license org.codehaus.classworlds.Launcher -Didea.version=2026.2.4 quarkus:dev
+[INFO] Scanning for projects...
+[INFO]
+[INFO] -----------------------< it.axon.poc:broker-poc >-----------------------
+[INFO] Building broker-poc 1.0.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] ------------------------------[ quarkus ]-------------------------------
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/quarkus/quarkus-messaging-amqp/4.0.1/quarkus-messaging-amqp-4.0.1.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/quarkus/quarkus-messaging-amqp/4.0.1/quarkus-messaging-amqp-4.0.1.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/quarkus/quarkus-messaging-amqp/4.0.1/quarkus-messaging-amqp-4.0.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-amqp/4.0.1/quarkus-messaging-amqp-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-amqp/4.0.1/quarkus-messaging-amqp-4.0.1.pom (3.5 kB at 3.7 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/quarkus/quarkus-messaging-amqp-parent/4.0.1/quarkus-messaging-amqp-parent-4.0.1.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/quarkus/quarkus-messaging-amqp-parent/4.0.1/quarkus-messaging-amqp-parent-4.0.1.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/quarkus/quarkus-messaging-amqp-parent/4.0.1/quarkus-messaging-amqp-parent-4.0.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-amqp-parent/4.0.1/quarkus-messaging-amqp-parent-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-amqp-parent/4.0.1/quarkus-messaging-amqp-parent-4.0.1.pom (724 B at 3.5 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/smallrye/reactive/smallrye-reactive-messaging-amqp/5.0.0-RC2/smallrye-reactive-messaging-amqp-5.0.0-RC2.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/smallrye/reactive/smallrye-reactive-messaging-amqp/5.0.0-RC2/smallrye-reactive-messaging-amqp-5.0.0-RC2.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/smallrye/reactive/smallrye-reactive-messaging-amqp/5.0.0-RC2/smallrye-reactive-messaging-amqp-5.0.0-RC2.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/smallrye/reactive/smallrye-reactive-messaging-amqp/5.0.0-RC2/smallrye-reactive-messaging-amqp-5.0.0-RC2.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/smallrye/reactive/smallrye-reactive-messaging-amqp/5.0.0-RC2/smallrye-reactive-messaging-amqp-5.0.0-RC2.pom (4.9 kB at 14 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/smallrye/reactive/smallrye-mutiny-vertx-amqp-client/4.1.1/smallrye-mutiny-vertx-amqp-client-4.1.1.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/smallrye/reactive/smallrye-mutiny-vertx-amqp-client/4.1.1/smallrye-mutiny-vertx-amqp-client-4.1.1.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/smallrye/reactive/smallrye-mutiny-vertx-amqp-client/4.1.1/smallrye-mutiny-vertx-amqp-client-4.1.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/smallrye/reactive/smallrye-mutiny-vertx-amqp-client/4.1.1/smallrye-mutiny-vertx-amqp-client-4.1.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/smallrye/reactive/smallrye-mutiny-vertx-amqp-client/4.1.1/smallrye-mutiny-vertx-amqp-client-4.1.1.pom (7.2 kB at 16 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/vertx/vertx-amqp-client/5.2.3/vertx-amqp-client-5.2.3.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/vertx/vertx-amqp-client/5.2.3/vertx-amqp-client-5.2.3.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/vertx/vertx-amqp-client/5.2.3/vertx-amqp-client-5.2.3.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/vertx/vertx-amqp-client/5.2.3/vertx-amqp-client-5.2.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/vertx/vertx-amqp-client/5.2.3/vertx-amqp-client-5.2.3.pom (6.6 kB at 236 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/vertx/vertx-proton/5.2.3/vertx-proton-5.2.3.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/vertx/vertx-proton/5.2.3/vertx-proton-5.2.3.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/vertx/vertx-proton/5.2.3/vertx-proton-5.2.3.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/vertx/vertx-proton/5.2.3/vertx-proton-5.2.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/vertx/vertx-proton/5.2.3/vertx-proton-5.2.3.pom (5.7 kB at 19 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/vertx/vertx-proton-aggregator/5.2.3/vertx-proton-aggregator-5.2.3.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/vertx/vertx-proton-aggregator/5.2.3/vertx-proton-aggregator-5.2.3.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/vertx/vertx-proton-aggregator/5.2.3/vertx-proton-aggregator-5.2.3.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/vertx/vertx-proton-aggregator/5.2.3/vertx-proton-aggregator-5.2.3.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/vertx/vertx-proton-aggregator/5.2.3/vertx-proton-aggregator-5.2.3.pom (2.8 kB at 106 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/org/apache/qpid/proton-j/0.35.0/proton-j-0.35.0.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/org/apache/qpid/proton-j/0.35.0/proton-j-0.35.0.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/org/apache/qpid/proton-j/0.35.0/proton-j-0.35.0.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/qpid/proton-j/0.35.0/proton-j-0.35.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/qpid/proton-j/0.35.0/proton-j-0.35.0.pom (3.2 kB at 73 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/org/apache/qpid/proton-j-parent/0.35.0/proton-j-parent-0.35.0.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/org/apache/qpid/proton-j-parent/0.35.0/proton-j-parent-0.35.0.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/org/apache/qpid/proton-j-parent/0.35.0/proton-j-parent-0.35.0.pom
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/qpid/proton-j-parent/0.35.0/proton-j-parent-0.35.0.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/qpid/proton-j-parent/0.35.0/proton-j-parent-0.35.0.pom (10 kB at 116 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/quarkus/quarkus-messaging-amqp/4.0.1/quarkus-messaging-amqp-4.0.1.jar
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/smallrye/reactive/smallrye-reactive-messaging-amqp/5.0.0-RC2/smallrye-reactive-messaging-amqp-5.0.0-RC2.jar
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/smallrye/reactive/smallrye-mutiny-vertx-amqp-client/4.1.1/smallrye-mutiny-vertx-amqp-client-4.1.1.jar
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/vertx/vertx-amqp-client/5.2.3/vertx-amqp-client-5.2.3.jar
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/vertx/vertx-proton/5.2.3/vertx-proton-5.2.3.jar
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/org/apache/qpid/proton-j/0.35.0/proton-j-0.35.0.jar
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/quarkus/quarkus-messaging-amqp/4.0.1/quarkus-messaging-amqp-4.0.1.jar
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/smallrye/reactive/smallrye-reactive-messaging-amqp/5.0.0-RC2/smallrye-reactive-messaging-amqp-5.0.0-RC2.jar
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/smallrye/reactive/smallrye-mutiny-vertx-amqp-client/4.1.1/smallrye-mutiny-vertx-amqp-client-4.1.1.jar
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/vertx/vertx-amqp-client/5.2.3/vertx-amqp-client-5.2.3.jar
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/vertx/vertx-proton/5.2.3/vertx-proton-5.2.3.jar
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/org/apache/qpid/proton-j/0.35.0/proton-j-0.35.0.jar
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/quarkus/quarkus-messaging-amqp/4.0.1/quarkus-messaging-amqp-4.0.1.jar
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/smallrye/reactive/smallrye-reactive-messaging-amqp/5.0.0-RC2/smallrye-reactive-messaging-amqp-5.0.0-RC2.jar
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/smallrye/reactive/smallrye-mutiny-vertx-amqp-client/4.1.1/smallrye-mutiny-vertx-amqp-client-4.1.1.jar
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/vertx/vertx-amqp-client/5.2.3/vertx-amqp-client-5.2.3.jar
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/vertx/vertx-proton/5.2.3/vertx-proton-5.2.3.jar
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/org/apache/qpid/proton-j/0.35.0/proton-j-0.35.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-amqp/4.0.1/quarkus-messaging-amqp-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-amqp/4.0.1/quarkus-messaging-amqp-4.0.1.jar (9.9 kB at 82 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/smallrye/reactive/smallrye-reactive-messaging-amqp/5.0.0-RC2/smallrye-reactive-messaging-amqp-5.0.0-RC2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/smallrye/reactive/smallrye-mutiny-vertx-amqp-client/4.1.1/smallrye-mutiny-vertx-amqp-client-4.1.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/vertx/vertx-amqp-client/5.2.3/vertx-amqp-client-5.2.3.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/vertx/vertx-proton/5.2.3/vertx-proton-5.2.3.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/qpid/proton-j/0.35.0/proton-j-0.35.0.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/smallrye/reactive/smallrye-mutiny-vertx-amqp-client/4.1.1/smallrye-mutiny-vertx-amqp-client-4.1.1.jar (30 kB at 1.0 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/vertx/vertx-amqp-client/5.2.3/vertx-amqp-client-5.2.3.jar (66 kB at 728 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/vertx/vertx-proton/5.2.3/vertx-proton-5.2.3.jar (122 kB at 1.1 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/qpid/proton-j/0.35.0/proton-j-0.35.0.jar (761 kB at 4.8 MB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/smallrye/reactive/smallrye-reactive-messaging-amqp/5.0.0-RC2/smallrye-reactive-messaging-amqp-5.0.0-RC2.jar (194 kB at 1.2 MB/s)
+[INFO]
+[INFO] --- quarkus:4.0.1:dev (default-cli) @ broker-poc ---
+[INFO] Invoking resources:3.3.1:resources (default-resources) @ broker-poc
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Invoking quarkus:4.0.1:generate-code (default-generate-code) @ broker-poc
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/quarkus/quarkus-messaging-amqp-deployment/4.0.1/quarkus-messaging-amqp-deployment-4.0.1.pom
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/quarkus/quarkus-messaging-amqp-deployment/4.0.1/quarkus-messaging-amqp-deployment-4.0.1.pom
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/quarkus/quarkus-messaging-amqp-deployment/4.0.1/quarkus-messaging-amqp-deployment-4.0.1.pom
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-amqp-deployment/4.0.1/quarkus-messaging-amqp-deployment-4.0.1.pom
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-amqp-deployment/4.0.1/quarkus-messaging-amqp-deployment-4.0.1.pom (4.7 kB at 12 kB/s)
+Downloading from movyon: https://nexus.movyon.com/repository/tutor3/io/quarkus/quarkus-messaging-amqp-deployment/4.0.1/quarkus-messaging-amqp-deployment-4.0.1.jar
+Downloading from movyon-sicve: https://nexus.movyon.com/repository/sicve/io/quarkus/quarkus-messaging-amqp-deployment/4.0.1/quarkus-messaging-amqp-deployment-4.0.1.jar
+Downloading from database-drivers: https://nexus.movyon.com/repository/database-drivers/io/quarkus/quarkus-messaging-amqp-deployment/4.0.1/quarkus-messaging-amqp-deployment-4.0.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-amqp-deployment/4.0.1/quarkus-messaging-amqp-deployment-4.0.1.jar
+Downloaded from central: https://repo.maven.apache.org/maven2/io/quarkus/quarkus-messaging-amqp-deployment/4.0.1/quarkus-messaging-amqp-deployment-4.0.1.jar (25 kB at 818 kB/s)
+[INFO] Invoking compiler:3.16.0:compile (default-compile) @ broker-poc
+[INFO] Recompiling the module because of added or removed source files.
+[INFO] Compiling 2 source files with javac [debug parameters release 21] to target/classes
+[INFO] Invoking resources:3.3.1:testResources (default-testResources) @ broker-poc
+[INFO] skip non existing resourceDirectory /home/fmuia/work/projects/axon-platform/axon/axon-poc/src/test/resources
+[INFO] Invoking quarkus:4.0.1:generate-code-tests (default-generate-code-tests) @ broker-poc
+[INFO] Invoking compiler:3.16.0:testCompile (default-testCompile) @ broker-poc
+[INFO] Recompiling the module because of changed dependency.
+Listening for transport dt_socket at address: 5005
+2026-12-03 08:17:54,144 WARN  [io.quarkus.maven.dependency] (build-16) Artifact it.axon.poc:broker-poc does not have a defined module name; using computed name it.axon.poc.broker.poc
+2026-12-03 08:17:54,144 WARN  [io.quarkus.maven.dependency] (build-10) Artifact it.axon.poc:broker-poc does not have a defined module name; using computed name it.axon.poc.broker.poc
+2026-12-03 08:17:54,701 INFO  [org.testcontainers.DockerClientFactory] (build-21) Docker host IP address is localhost
+2026-12-03 08:17:54,711 INFO  [org.testcontainers.DockerClientFactory] (build-21) Connected to docker:
+  Server Version: 29.1.3
+  API Version: 1.52
+  Operating System: Ubuntu 26.04.1 LTS
+  Total Memory: 39831 MB
+2026-12-03 08:17:54,717 INFO  [org.testcontainers.images.PullPolicy] (build-21) Image pull policy will be performed by: DefaultPullPolicy()
+2026-12-03 08:17:54,718 INFO  [org.testcontainers.utility.ImageNameSubstitutor] (build-21) Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+2026-12-03 08:17:54,720 INFO  [org.testcontainers.DockerClientFactory] (build-21) Checking the system...
+2026-12-03 08:17:54,721 INFO  [org.testcontainers.DockerClientFactory] (build-21) ✔︎ Docker server version should be at least 1.6.0
+2026-12-03 08:17:58,120 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Starting to pull image
+2026-12-03 08:17:58,132 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  0 pending,  0 downloaded,  0 extracted, (0 bytes/0 bytes)
+2026-12-03 08:18:00,815 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers: 12 pending,  1 downloaded,  0 extracted, (0 bytes/? MB)
+2026-12-03 08:18:00,816 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers: 11 pending,  2 downloaded,  0 extracted, (0 bytes/? MB)
+2026-12-03 08:18:00,913 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers: 10 pending,  3 downloaded,  0 extracted, (0 bytes/? MB)
+2026-12-03 08:18:00,913 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  9 pending,  4 downloaded,  0 extracted, (0 bytes/? MB)
+2026-12-03 08:18:00,914 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  8 pending,  5 downloaded,  0 extracted, (0 bytes/? MB)
+2026-12-03 08:18:00,914 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  7 pending,  6 downloaded,  0 extracted, (0 bytes/? MB)
+2026-12-03 08:18:07,312 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  6 pending,  7 downloaded,  0 extracted, (64 MB/? MB)
+2026-12-03 08:18:08,112 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  5 pending,  8 downloaded,  0 extracted, (73 MB/? MB)
+2026-12-03 08:18:21,812 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  4 pending,  9 downloaded,  0 extracted, (226 MB/? MB)
+2026-12-03 08:18:22,112 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  3 pending, 10 downloaded,  0 extracted, (230 MB/? MB)
+2026-12-03 08:18:22,349 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  3 pending, 10 downloaded,  1 extracted, (233 MB/? MB)
+2026-12-03 08:18:25,313 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  2 pending, 11 downloaded,  1 extracted, (266 MB/? MB)
+2026-12-03 08:18:25,412 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  1 pending, 12 downloaded,  1 extracted, (267 MB/? MB)
+2026-12-03 08:18:29,812 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  0 pending, 13 downloaded,  1 extracted, (309 MB/309 MB)
+2026-12-03 08:18:31,259 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  0 pending, 13 downloaded,  2 extracted, (309 MB/309 MB)
+2026-12-03 08:18:31,332 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  0 pending, 13 downloaded,  3 extracted, (309 MB/309 MB)
+2026-12-03 08:18:31,345 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  0 pending, 13 downloaded,  4 extracted, (309 MB/309 MB)
+2026-12-03 08:18:31,425 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  0 pending, 13 downloaded,  5 extracted, (309 MB/309 MB)
+2026-12-03 08:18:31,526 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  0 pending, 13 downloaded,  6 extracted, (309 MB/309 MB)
+2026-12-03 08:18:31,546 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  0 pending, 13 downloaded,  7 extracted, (309 MB/309 MB)
+2026-12-03 08:18:31,722 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  0 pending, 13 downloaded,  8 extracted, (309 MB/309 MB)
+2026-12-03 08:18:31,735 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  0 pending, 13 downloaded,  9 extracted, (309 MB/309 MB)
+2026-12-03 08:18:31,930 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  0 pending, 13 downloaded, 10 extracted, (309 MB/309 MB)
+2026-12-03 08:18:32,016 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  0 pending, 13 downloaded, 11 extracted, (309 MB/309 MB)
+2026-12-03 08:18:32,020 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  0 pending, 13 downloaded, 12 extracted, (309 MB/309 MB)
+2026-12-03 08:18:32,025 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pulling image layers:  0 pending, 13 downloaded, 13 extracted, (309 MB/309 MB)
+2026-12-03 08:18:32,034 INFO  [tc.quay.io/arkmq-org/arkmq-org-broker:artemis.2.57.0] (docker-java-stream--458919618) Pull complete. 13 layers, pulled in 33s (downloaded 309 MB at 9 MB/s)
+2026-12-03 08:18:35,903 INFO  [io.quarkus.smallrye.reactivemessaging.amqp.deployment.AmqpDevServicesProcessor] (ForkJoinPool.commonPool-worker-5) Dev Services for AMQP started. Other Quarkus applications in dev mode will find the broker automatically. For Quarkus applications in production mode, you can connect to this by starting your application with -Damqp-host=localhost -Damqp-port=32818 -Damqp-username=admin -Damqp-password=admin
+__  ____  __  _____   ___  __ ____  ______
+ --/ __ \/ / / / _ | / _ \/ //_/ / / / __/
+ -/ /_/ / /_/ / __ |/ , _/ ,< / /_/ /\ \
+--\___\_\____/_/ |_/_/|_/_/|_|\____/___/
+2026-12-03 08:18:36,219 INFO  [io.smallrye.reactive.messaging.amqp] (Quarkus Main Thread) SRMSG16201: AMQP broker configured to localhost:32818 for channel poc-in
+
+2026-12-03 08:18:36,319 INFO  [io.smallrye.reactive.messaging.amqp] (Quarkus Main Thread) SRMSG16201: AMQP broker configured to localhost:32818 for channel poc-out
+2026-12-03 08:18:36,342 INFO  [io.smallrye.reactive.messaging.amqp] (vert.x-eventloop-thread-0) SRMSG16212: Establishing connection with AMQP broker
+2026-12-03 08:18:36,349 INFO  [io.smallrye.reactive.messaging.amqp] (vert.x-eventloop-thread-1) SRMSG16212: Establishing connection with AMQP broker
+2026-12-03 08:18:36,408 INFO  [io.quarkus] (Quarkus Main Thread) broker-poc 1.0.0-SNAPSHOT on JVM (powered by Quarkus 4.0.1) started in 42.983s. Listening on: http://localhost:8080
+2026-12-03 08:18:36,408 INFO  [io.quarkus] (Quarkus Main Thread) Profile dev activated. Live Coding activated.
+2026-12-03 08:18:36,409 INFO  [io.quarkus] (Quarkus Main Thread) Installed features: [cdi, compose, messaging, messaging-amqp, rest, smallrye-context-propagation, vertx]
+2026-12-03 08:18:36,643 INFO  [io.smallrye.reactive.messaging.amqp] (vert.x-eventloop-thread-1) SRMSG16213: Connection with AMQP broker established
+2026-12-03 08:18:36,643 INFO  [io.smallrye.reactive.messaging.amqp] (vert.x-eventloop-thread-0) SRMSG16213: Connection with AMQP broker established
+2026-12-03 08:18:36,691 INFO  [io.smallrye.reactive.messaging.amqp] (vert.x-eventloop-thread-1) SRMSG16203: AMQP Receiver listening address axon.poc.events
+2026-12-03 08:18:56,185 INFO  [it.axon.poc.BrokerFlow] (vert.x-eventloop-thread-1) POC_APPLIED id=rmq-001
+2026-12-03 08:19:01,384 INFO  [it.axon.poc.BrokerFlow] (vert.x-eventloop-thread-1) POC_DUPLICATE_IGNORED id=rmq-001
+2026-12-03 08:19:04,753 WARN  [it.axon.poc.BrokerFlow] (vert.x-eventloop-thread-1) POC_NACK id=nack-rmq-001
+2026-12-03 08:19:04,754 ERROR [io.smallrye.reactive.messaging.amqp] (vert.x-eventloop-thread-1) SRMSG16219: A message sent to channel `poc-in` has been nacked, rejecting the AMQP message and fail-stop
+2026-12-03 08:19:04,754 ERROR [io.smallrye.reactive.messaging.amqp] (vert.x-eventloop-thread-1) SRMSG16225: Failure reported for channel `poc-in`, closing client
+
+Exception in BrokerFlow.java:38
+          36          if (id.startsWith("nack-") && failedOnce.add(id)) {
+          37              LOG.warnf("POC_NACK id=%s", id);
+        → 38              return message.nack(new IllegalStateException("nack intenzionale del PoC"));
+          39          }
+          40  : java.lang.IllegalStateException: nack intenzionale del PoC
+        at it.axon.poc.BrokerFlow.consume(BrokerFlow.java:38)
+        at it.axon.poc.BrokerFlow_ClientProxy.consume(Unknown Source)
+        at it.axon.poc.BrokerFlow_SmallRyeMessagingInvoker_consume_88a77f5f99076f958834ad66b55b1f3dabf9589e.invoke(Unknown Source)
+        at io.smallrye.reactive.messaging.providers.AbstractMediator.invoke(AbstractMediator.java:164)
+        at io.smallrye.reactive.messaging.providers.AbstractMediator.lambda$invokeOnMessageContext$13(AbstractMediator.java:172)
+        at io.smallrye.reactive.messaging.providers.locals.LocalContextMetadata.lambda$invokeOnMessageContext$0(LocalContextMetadata.java:34)
+        at io.smallrye.reactive.messaging.providers.locals.LocalContextMetadata.lambda$invokeOnMessageContext$1(LocalContextMetadata.java:53)
+        at io.smallrye.reactive.messaging.providers.helpers.VertxContext.runOnContext(VertxContext.java:40)
+        at io.smallrye.reactive.messaging.providers.locals.LocalContextMetadata.lambda$invokeOnMessageContext$2(LocalContextMetadata.java:51)
+        at io.smallrye.context.impl.wrappers.SlowContextualConsumer.accept(SlowContextualConsumer.java:21)
+        at io.smallrye.mutiny.operators.uni.builders.UniCreateWithEmitter.subscribe(UniCreateWithEmitter.java:22)
+        at io.smallrye.mutiny.operators.AbstractUni.subscribe(AbstractUni.java:35)
+        at io.smallrye.mutiny.operators.uni.UniOnItemTransformToUni.subscribe(UniOnItemTransformToUni.java:25)
+        at io.smallrye.mutiny.operators.AbstractUni.subscribe(AbstractUni.java:35)
+        at io.smallrye.mutiny.operators.uni.UniOnItemOrFailureFlatMap.subscribe(UniOnItemOrFailureFlatMap.java:27)
+        at io.smallrye.mutiny.operators.AbstractUni.subscribe(AbstractUni.java:35)
+        at io.smallrye.mutiny.converters.uni.UniToMultiPublisher$UniToMultiSubscription.request(UniToMultiPublisher.java:74)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber.innerOnSubscribe(MultiConcatMapOp.java:109)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber$InnerSubscriber.onSubscribe(MultiConcatMapOp.java:325)
+        at io.smallrye.mutiny.converters.uni.UniToMultiPublisher.subscribe(UniToMultiPublisher.java:25)
+        at io.smallrye.mutiny.groups.MultiCreate$1.subscribe(MultiCreate.java:165)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber.onItem(MultiConcatMapOp.java:119)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber.innerOnItem(MultiConcatMapOp.java:133)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber$InnerSubscriber.onItem(MultiConcatMapOp.java:330)
+        at io.smallrye.mutiny.subscription.MultiSubscriber.onNext(MultiSubscriber.java:61)
+        at io.smallrye.mutiny.converters.uni.UniToMultiPublisher$UniToMultiSubscription.onItem(UniToMultiPublisher.java:94)
+        at io.smallrye.mutiny.operators.uni.builders.UniCreateFromKnownItem$KnownItemSubscription.forward(UniCreateFromKnownItem.java:42)
+        at io.smallrye.mutiny.operators.uni.builders.UniCreateFromKnownItem.subscribe(UniCreateFromKnownItem.java:23)
+        at io.smallrye.mutiny.operators.AbstractUni.subscribe(AbstractUni.java:35)
+        at io.smallrye.mutiny.converters.uni.UniToMultiPublisher$UniToMultiSubscription.request(UniToMultiPublisher.java:74)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber.innerOnSubscribe(MultiConcatMapOp.java:109)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber$InnerSubscriber.onSubscribe(MultiConcatMapOp.java:325)
+        at io.smallrye.mutiny.converters.uni.UniToMultiPublisher.subscribe(UniToMultiPublisher.java:25)
+        at io.smallrye.mutiny.groups.MultiCreate$1.subscribe(MultiCreate.java:165)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber.onItem(MultiConcatMapOp.java:119)
+        at io.smallrye.mutiny.operators.multi.MultiOperatorProcessor.onItem(MultiOperatorProcessor.java:100)
+        at io.smallrye.reactive.messaging.providers.locals.ContextOperator$ContextMulti$ContextProcessor.lambda$onItem$1(ContextOperator.java:71)
+        at io.smallrye.reactive.messaging.providers.helpers.VertxContext.lambda$runOnContext$0(VertxContext.java:42)
+        at io.vertx.core.internal.ContextInternal.dispatch(ContextInternal.java:258)
+        at io.vertx.core.internal.ContextInternal.dispatch(ContextInternal.java:240)
+        at io.vertx.core.internal.ContextInternal.lambda$runOnContext$0(ContextInternal.java:51)
+        at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:148)
+        at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:141)
+        at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:535)
+        at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:228)
+        at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1214)
+        at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+        at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+        at java.base/java.lang.Thread.run(Thread.java:1583)
+
+
+2026-12-03 08:19:04,765 ERROR [io.smallrye.reactive.messaging.provider] (vert.x-eventloop-thread-1) SRMSG00201: Error caught while processing a message in method it.axon.poc.BrokerFlow#consume
+
+Exception in BrokerFlow.java:38
+          36          if (id.startsWith("nack-") && failedOnce.add(id)) {
+          37              LOG.warnf("POC_NACK id=%s", id);
+        → 38              return message.nack(new IllegalStateException("nack intenzionale del PoC"));
+          39          }
+          40  : java.lang.IllegalStateException: nack intenzionale del PoC
+        at it.axon.poc.BrokerFlow.consume(BrokerFlow.java:38)
+        at it.axon.poc.BrokerFlow_ClientProxy.consume(Unknown Source)
+        at it.axon.poc.BrokerFlow_SmallRyeMessagingInvoker_consume_88a77f5f99076f958834ad66b55b1f3dabf9589e.invoke(Unknown Source)
+        at io.smallrye.reactive.messaging.providers.AbstractMediator.invoke(AbstractMediator.java:164)
+        at io.smallrye.reactive.messaging.providers.AbstractMediator.lambda$invokeOnMessageContext$13(AbstractMediator.java:172)
+        at io.smallrye.reactive.messaging.providers.locals.LocalContextMetadata.lambda$invokeOnMessageContext$0(LocalContextMetadata.java:34)
+        at io.smallrye.reactive.messaging.providers.locals.LocalContextMetadata.lambda$invokeOnMessageContext$1(LocalContextMetadata.java:53)
+        at io.smallrye.reactive.messaging.providers.helpers.VertxContext.runOnContext(VertxContext.java:40)
+        at io.smallrye.reactive.messaging.providers.locals.LocalContextMetadata.lambda$invokeOnMessageContext$2(LocalContextMetadata.java:51)
+        at io.smallrye.context.impl.wrappers.SlowContextualConsumer.accept(SlowContextualConsumer.java:21)
+        at io.smallrye.mutiny.operators.uni.builders.UniCreateWithEmitter.subscribe(UniCreateWithEmitter.java:22)
+        at io.smallrye.mutiny.operators.AbstractUni.subscribe(AbstractUni.java:35)
+        at io.smallrye.mutiny.operators.uni.UniOnItemTransformToUni.subscribe(UniOnItemTransformToUni.java:25)
+        at io.smallrye.mutiny.operators.AbstractUni.subscribe(AbstractUni.java:35)
+        at io.smallrye.mutiny.operators.uni.UniOnItemOrFailureFlatMap.subscribe(UniOnItemOrFailureFlatMap.java:27)
+        at io.smallrye.mutiny.operators.AbstractUni.subscribe(AbstractUni.java:35)
+        at io.smallrye.mutiny.converters.uni.UniToMultiPublisher$UniToMultiSubscription.request(UniToMultiPublisher.java:74)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber.innerOnSubscribe(MultiConcatMapOp.java:109)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber$InnerSubscriber.onSubscribe(MultiConcatMapOp.java:325)
+        at io.smallrye.mutiny.converters.uni.UniToMultiPublisher.subscribe(UniToMultiPublisher.java:25)
+        at io.smallrye.mutiny.groups.MultiCreate$1.subscribe(MultiCreate.java:165)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber.onItem(MultiConcatMapOp.java:119)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber.innerOnItem(MultiConcatMapOp.java:133)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber$InnerSubscriber.onItem(MultiConcatMapOp.java:330)
+        at io.smallrye.mutiny.subscription.MultiSubscriber.onNext(MultiSubscriber.java:61)
+        at io.smallrye.mutiny.converters.uni.UniToMultiPublisher$UniToMultiSubscription.onItem(UniToMultiPublisher.java:94)
+        at io.smallrye.mutiny.operators.uni.builders.UniCreateFromKnownItem$KnownItemSubscription.forward(UniCreateFromKnownItem.java:42)
+        at io.smallrye.mutiny.operators.uni.builders.UniCreateFromKnownItem.subscribe(UniCreateFromKnownItem.java:23)
+        at io.smallrye.mutiny.operators.AbstractUni.subscribe(AbstractUni.java:35)
+        at io.smallrye.mutiny.converters.uni.UniToMultiPublisher$UniToMultiSubscription.request(UniToMultiPublisher.java:74)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber.innerOnSubscribe(MultiConcatMapOp.java:109)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber$InnerSubscriber.onSubscribe(MultiConcatMapOp.java:325)
+        at io.smallrye.mutiny.converters.uni.UniToMultiPublisher.subscribe(UniToMultiPublisher.java:25)
+        at io.smallrye.mutiny.groups.MultiCreate$1.subscribe(MultiCreate.java:165)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber.onItem(MultiConcatMapOp.java:119)
+        at io.smallrye.mutiny.operators.multi.MultiOperatorProcessor.onItem(MultiOperatorProcessor.java:100)
+        at io.smallrye.reactive.messaging.providers.locals.ContextOperator$ContextMulti$ContextProcessor.lambda$onItem$1(ContextOperator.java:71)
+        at io.smallrye.reactive.messaging.providers.helpers.VertxContext.lambda$runOnContext$0(VertxContext.java:42)
+        at io.vertx.core.internal.ContextInternal.dispatch(ContextInternal.java:258)
+        at io.vertx.core.internal.ContextInternal.dispatch(ContextInternal.java:240)
+        at io.vertx.core.internal.ContextInternal.lambda$runOnContext$0(ContextInternal.java:51)
+        at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:148)
+        at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:141)
+        at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:535)
+        at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:228)
+        at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1214)
+        at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+        at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+        at java.base/java.lang.Thread.run(Thread.java:1583)
+
+
+2026-12-03 08:19:04,768 ERROR [io.smallrye.reactive.messaging.provider] (vert.x-eventloop-thread-1) SRMSG00201: Error caught while processing a message in method it.axon.poc.BrokerFlow#consume
+
+Exception in BrokerFlow.java:38
+          36          if (id.startsWith("nack-") && failedOnce.add(id)) {
+          37              LOG.warnf("POC_NACK id=%s", id);
+        → 38              return message.nack(new IllegalStateException("nack intenzionale del PoC"));
+          39          }
+          40  : java.lang.IllegalStateException: nack intenzionale del PoC
+        at it.axon.poc.BrokerFlow.consume(BrokerFlow.java:38)
+        at it.axon.poc.BrokerFlow_ClientProxy.consume(Unknown Source)
+        at it.axon.poc.BrokerFlow_SmallRyeMessagingInvoker_consume_88a77f5f99076f958834ad66b55b1f3dabf9589e.invoke(Unknown Source)
+        at io.smallrye.reactive.messaging.providers.AbstractMediator.invoke(AbstractMediator.java:164)
+        at io.smallrye.reactive.messaging.providers.AbstractMediator.lambda$invokeOnMessageContext$13(AbstractMediator.java:172)
+        at io.smallrye.reactive.messaging.providers.locals.LocalContextMetadata.lambda$invokeOnMessageContext$0(LocalContextMetadata.java:34)
+        at io.smallrye.reactive.messaging.providers.locals.LocalContextMetadata.lambda$invokeOnMessageContext$1(LocalContextMetadata.java:53)
+        at io.smallrye.reactive.messaging.providers.helpers.VertxContext.runOnContext(VertxContext.java:40)
+        at io.smallrye.reactive.messaging.providers.locals.LocalContextMetadata.lambda$invokeOnMessageContext$2(LocalContextMetadata.java:51)
+        at io.smallrye.context.impl.wrappers.SlowContextualConsumer.accept(SlowContextualConsumer.java:21)
+        at io.smallrye.mutiny.operators.uni.builders.UniCreateWithEmitter.subscribe(UniCreateWithEmitter.java:22)
+        at io.smallrye.mutiny.operators.AbstractUni.subscribe(AbstractUni.java:35)
+        at io.smallrye.mutiny.operators.uni.UniOnItemTransformToUni.subscribe(UniOnItemTransformToUni.java:25)
+        at io.smallrye.mutiny.operators.AbstractUni.subscribe(AbstractUni.java:35)
+        at io.smallrye.mutiny.operators.uni.UniOnItemOrFailureFlatMap.subscribe(UniOnItemOrFailureFlatMap.java:27)
+        at io.smallrye.mutiny.operators.AbstractUni.subscribe(AbstractUni.java:35)
+        at io.smallrye.mutiny.converters.uni.UniToMultiPublisher$UniToMultiSubscription.request(UniToMultiPublisher.java:74)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber.innerOnSubscribe(MultiConcatMapOp.java:109)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber$InnerSubscriber.onSubscribe(MultiConcatMapOp.java:325)
+        at io.smallrye.mutiny.converters.uni.UniToMultiPublisher.subscribe(UniToMultiPublisher.java:25)
+        at io.smallrye.mutiny.groups.MultiCreate$1.subscribe(MultiCreate.java:165)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber.onItem(MultiConcatMapOp.java:119)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber.innerOnItem(MultiConcatMapOp.java:133)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber$InnerSubscriber.onItem(MultiConcatMapOp.java:330)
+        at io.smallrye.mutiny.subscription.MultiSubscriber.onNext(MultiSubscriber.java:61)
+        at io.smallrye.mutiny.converters.uni.UniToMultiPublisher$UniToMultiSubscription.onItem(UniToMultiPublisher.java:94)
+        at io.smallrye.mutiny.operators.uni.builders.UniCreateFromKnownItem$KnownItemSubscription.forward(UniCreateFromKnownItem.java:42)
+        at io.smallrye.mutiny.operators.uni.builders.UniCreateFromKnownItem.subscribe(UniCreateFromKnownItem.java:23)
+        at io.smallrye.mutiny.operators.AbstractUni.subscribe(AbstractUni.java:35)
+        at io.smallrye.mutiny.converters.uni.UniToMultiPublisher$UniToMultiSubscription.request(UniToMultiPublisher.java:74)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber.innerOnSubscribe(MultiConcatMapOp.java:109)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber$InnerSubscriber.onSubscribe(MultiConcatMapOp.java:325)
+        at io.smallrye.mutiny.converters.uni.UniToMultiPublisher.subscribe(UniToMultiPublisher.java:25)
+        at io.smallrye.mutiny.groups.MultiCreate$1.subscribe(MultiCreate.java:165)
+        at io.smallrye.mutiny.operators.multi.MultiConcatMapOp$MainSubscriber.onItem(MultiConcatMapOp.java:119)
+        at io.smallrye.mutiny.operators.multi.MultiOperatorProcessor.onItem(MultiOperatorProcessor.java:100)
+        at io.smallrye.reactive.messaging.providers.locals.ContextOperator$ContextMulti$ContextProcessor.lambda$onItem$1(ContextOperator.java:71)
+        at io.smallrye.reactive.messaging.providers.helpers.VertxContext.lambda$runOnContext$0(VertxContext.java:42)
+        at io.vertx.core.internal.ContextInternal.dispatch(ContextInternal.java:258)
+        at io.vertx.core.internal.ContextInternal.dispatch(ContextInternal.java:240)
+        at io.vertx.core.internal.ContextInternal.lambda$runOnContext$0(ContextInternal.java:51)
+        at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:148)
+        at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:141)
+        at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:535)
+        at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:228)
+        at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1214)
+        at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+        at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+        at java.base/java.lang.Thread.run(Thread.java:1583)
+
+
